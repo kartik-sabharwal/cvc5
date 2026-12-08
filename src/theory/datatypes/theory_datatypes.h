@@ -276,7 +276,7 @@ class TheoryDatatypes : public Theory
    * currently in the equality engine. If so, we add pending lemmas on the
    * inference manager.
    */
-  void checkSplit();
+  void checkSplit(bool lastCall);
   /** for checking whether two codatatype terms must be equal */
   void separateBisimilar(std::vector<Node>& part,
                          std::vector<std::vector<Node> >& part_out,
@@ -328,6 +328,10 @@ class TheoryDatatypes : public Theory
   CarePairArgumentCallback d_cpacb;
   /** Proves the expansion of nullable.lift, if proofs are enabled */
   std::unique_ptr<EagerProofGenerator> d_epg;
+  bool d_eagerSplitFull;
+  uint64_t d_eagerSplitFullCounter;
+  uint64_t d_eagerSplitFullPeriod;
+  bool d_eagerSplitLastCall;
 }; /* class TheoryDatatypes */
 
 }  // namespace datatypes
