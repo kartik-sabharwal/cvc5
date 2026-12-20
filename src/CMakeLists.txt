@@ -954,6 +954,8 @@ libcvc5_add_sources(
   theory/quantifiers/induction/conjecture_generator.h
   theory/quantifiers/induction/e_match.cpp
   theory/quantifiers/induction/e_match.h
+  theory/quantifiers/get_score.cpp
+  theory/quantifiers/get_score.h
   theory/quantifiers/inst_match.cpp
   theory/quantifiers/inst_match.h
   theory/quantifiers/inst_match_trie.cpp
